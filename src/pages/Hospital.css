@@ -1,0 +1,87 @@
+.hospital-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  color: #c0392b;
+  margin-bottom: 30px;
+}
+
+.organization-section {
+  margin-bottom: 40px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.organization-section h2 {
+  color: #e74c3c;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e74c3c;
+  padding-bottom: 5px;
+}
+
+.tables-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.table-card {
+  flex: 1;
+  min-width: 300px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+.table-card h3 {
+  color: #c0392b;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+table th {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .tables-container {
+    flex-direction: column;
+  }
+}
+.filter-section {
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-section label {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.filter-section .input {
+  max-width: 150px;
+}

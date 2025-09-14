@@ -1,0 +1,119 @@
+.organization-container {
+  padding: 40px 20px;
+  background: #f9fafc;
+  min-height: 100vh;
+}
+
+.organization-container h2 {
+  font-size: 2.2rem;
+  color: #b91c1c;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Form Styling */
+.organization-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.organization-form h3 {
+  color: #dc2626;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.organization-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.organization-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.organization-form button {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.organization-form button:hover {
+  background: #b91c1c;
+}
+
+/* Organization List */
+.organization-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.organization-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: left;
+}
+
+.organization-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.organization-card h3 {
+  color: #dc2626;
+  margin-bottom: 10px;
+}
+
+.organization-card p {
+  margin: 6px 0;
+  color: #333;
+}
+
+.organization-card .event {
+  background: #fef2f2;
+  color: #991b1b;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .organization-container {
+    padding: 20px 10px;
+  }
+
+  .organization-form {
+    padding: 15px;
+  }
+
+  .organization-form input,
+  .organization-form button {
+    font-size: 13px;
+  }
+}
