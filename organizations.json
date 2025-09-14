@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Red Cross Blood Center",
+    "contact": "+91-9876543210",
+    "email": "redcross@bloodcenter.org",
+    "address": "Sector 17, Chandigarh",
+    "upcomingEvent": "Blood Donation Camp - 15th Sep 2025"
+  },
+  {
+    "id": 2,
+    "name": "Fortis Hospital Blood Bank",
+    "contact": "+91-9988776655",
+    "email": "bloodbank@fortis.com",
+    "address": "Phase 8, Mohali, Punjab",
+    "upcomingEvent": "Plasma Donation Drive - 20th Sep 2025"
+  },
+  {
+    "id": 3,
+    "name": "PGIMER Blood Donation Center",
+    "contact": "+91-9012345678",
+    "email": "pgimerblood@pgimer.edu.in",
+    "address": "Sector 12, Chandigarh",
+    "upcomingEvent": "Mega Blood Drive - 25th Sep 2025"
+  },
+  {
+    "id": 4,
+    "name": "Max Super Speciality Hospital",
+    "contact": "+91-7766554433",
+    "email": "bloodbank@maxhealth.com",
+    "address": "Phase 6, Mohali, Punjab",
+    "upcomingEvent": "Platelet Donation Drive - 28th Sep 2025"
+  },
+  {
+    "id": 5,
+    "name": "Apollo Blood Bank",
+    "contact": "+91-8899776655",
+    "email": "donate@apollo.org",
+    "address": "Industrial Area, Phase 2, Chandigarh",
+    "upcomingEvent": "Plasma Donation Camp - 5th Oct 2025"
+  },
+  {
+    "id": 6,
+    "name": "Government Medical College Hospital",
+    "contact": "+91-9654321001",
+    "email": "gmchblood@gmch.edu.in",
+    "address": "Sector 32, Chandigarh",
+    "upcomingEvent": "Blood Donation Awareness Seminar - 10th Oct 2025"
+  },
+  {
+    "id": 7,
+    "name": "Civil Hospital Blood Center",
+    "contact": "+91-9123456789",
+    "email": "civilhospital@blood.org",
+    "address": "Sector 22, Chandigarh",
+    "upcomingEvent": "Whole Blood Donation Drive - 12th Oct 2025"
+  },
+  {
+    "id": 8,
+    "name": "Rotary Club Blood Bank",
+    "contact": "+91-9811122233",
+    "email": "rotaryclub@blood.org",
+    "address": "Zirakpur, Punjab",
+    "upcomingEvent": "Rotary Mega Blood Camp - 18th Oct 2025"
+  },
+  {
+    "id": 9,
+    "name": "Civil Hospital Blood Bank Panchkula",
+    "contact": "+91-7012345678",
+    "email": "pklbloodbank@haryanahealth.gov.in",
+    "address": "Sector 6, Panchkula, Haryana",
+    "upcomingEvent": "Blood Donation Drive - 22nd Sep 2025"
+  },
+  {
+    "id": 10,
+    "name": "MMU Mullana Blood Center",
+    "contact": "+91-7023456789",
+    "email": "mmublood@mmumullana.org",
+    "address": "Mullana, Ambala, Haryana",
+    "upcomingEvent": "Mega Blood Camp - 29th Sep 2025"
+  },
+  {
+    "id": 11,
+    "name": "LNJP Hospital Blood Bank",
+    "contact": "+91-7034567890",
+    "email": "lnjpblood@haryana.gov.in",
+    "address": "Kurukshetra, Haryana",
+    "upcomingEvent": "Plasma Donation Drive - 3rd Oct 2025"
+  },
+  {
+    "id": 12,
+    "name": "Kalpana Chawla Medical College Blood Bank",
+    "contact": "+91-7045678901",
+    "email": "kcmblood@kcgmckarnal.edu.in",
+    "address": "Karnal, Haryana",
+    "upcomingEvent": "Blood Donation Awareness Camp - 8th Oct 2025"
+  },
+  {
+    "id": 13,
+    "name": "Civil Hospital Blood Bank Hisar",
+    "contact": "+91-7056789012",
+    "email": "hisarbloodbank@haryanahealth.gov.in",
+    "address": "Hisar, Haryana",
+    "upcomingEvent": "Platelet Donation Camp - 14th Oct 2025"
+  },
+  {
+    "id": 14,
+    "name": "PGIMS Rohtak Blood Bank",
+    "contact": "+91-7067890123",
+    "email": "pgimsblood@pgimsrohtak.edu.in",
+    "address": "Rohtak, Haryana",
+    "upcomingEvent": "Mega Blood Donation Camp - 20th Oct 2025"
+  },
+  {
+    "id": 15,
+    "name": "Civil Hospital Blood Bank Sirsa",
+    "contact": "+91-7078901234",
+    "email": "sirsabloodbank@haryanahealth.gov.in",
+    "address": "Sirsa, Haryana",
+    "upcomingEvent": "Blood Donation Camp - 22nd Oct 2025"
+  },
+  {
+    "id": 16,
+    "name": "Guru Nanak Mission Hospital",
+    "contact": "+91-7089012345",
+    "email": "gnmblood@mission.org",
+    "address": "Ludhiana, Punjab",
+    "upcomingEvent": "Whole Blood Drive - 25th Oct 2025"
+  },
+  {
+    "id": 17,
+    "name": "Civil Hospital Blood Bank Jalandhar",
+    "contact": "+91-7090123456",
+    "email": "jalandharbloodbank@punjabhealth.gov.in",
+    "address": "Jalandhar, Punjab",
+    "upcomingEvent": "Plasma Donation - 28th Oct 2025"
+  },
+  {
+    "id": 18,
+    "name": "Christian Medical College Blood Bank",
+    "contact": "+91-7101234567",
+    "email": "cmcludhiana@cmc.edu.in",
+    "address": "Ludhiana, Punjab",
+    "upcomingEvent": "Mega Blood Camp - 30th Oct 2025"
+  },
+  {
+    "id": 19,
+    "name": "Civil Hospital Patiala Blood Center",
+    "contact": "+91-7112345678",
+    "email": "patialablood@punjabhealth.gov.in",
+    "address": "Patiala, Punjab",
+    "upcomingEvent": "Awareness Camp - 2nd Nov 2025"
+  },
+  {
+    "id": 20,
+    "name": "Rajindra Hospital Blood Bank",
+    "contact": "+91-7123456789",
+    "email": "rajindrablood@punjab.gov.in",
+    "address": "Patiala, Punjab",
+    "upcomingEvent": "Platelet Drive - 5th Nov 2025"
+  },
+  {
+    "id": 21,
+    "name": "Civil Hospital Ambala Blood Center",
+    "contact": "+91-7134567890",
+    "email": "ambalabloodbank@haryanahealth.gov.in",
+    "address": "Ambala Cantt, Haryana",
+    "upcomingEvent": "Plasma Collection - 8th Nov 2025"
+  },
+  {
+    "id": 22,
+    "name": "Civil Hospital Yamunanagar",
+    "contact": "+91-7145678901",
+    "email": "yamnabloodbank@haryanahealth.gov.in",
+    "address": "Yamunanagar, Haryana",
+    "upcomingEvent": "Blood Camp - 12th Nov 2025"
+  },
+  {
+    "id": 23,
+    "name": "Civil Hospital Gurgaon Blood Bank",
+    "contact": "+91-7156789012",
+    "email": "gurgaonbloodbank@haryanahealth.gov.in",
+    "address": "Sector 10, Gurgaon, Haryana",
+    "upcomingEvent": "Corporate Blood Drive - 15th Nov 2025"
+  },
+  {
+    "id": 24,
+    "name": "Medanta Blood Center",
+    "contact": "+91-7167890123",
+    "email": "medanta@bloodbank.org",
+    "address": "Sector 38, Gurgaon, Haryana",
+    "upcomingEvent": "Mega Plasma Camp - 18th Nov 2025"
+  },
+  {
+    "id": 25,
+    "name": "Artemis Hospital Blood Bank",
+    "contact": "+91-7178901234",
+    "email": "artemisblood@artemis.org",
+    "address": "Sector 51, Gurgaon, Haryana",
+    "upcomingEvent": "Blood Donation Week - 20th Nov 2025"
+  },
+  {
+    "id": 26,
+    "name": "Civil Hospital Panipat",
+    "contact": "+91-7189012345",
+    "email": "panipatblood@haryanahealth.gov.in",
+    "address": "Panipat, Haryana",
+    "upcomingEvent": "Blood Donation Awareness - 25th Nov 2025"
+  },
+  {
+    "id": 27,
+    "name": "Civil Hospital Sonipat",
+    "contact": "+91-7190123456",
+    "email": "sonipatbloodbank@haryanahealth.gov.in",
+    "address": "Sonipat, Haryana",
+    "upcomingEvent": "Mega Blood Camp - 28th Nov 2025"
+  },
+  {
+    "id": 28,
+    "name": "Civil Hospital Bhiwani",
+    "contact": "+91-7201234567",
+    "email": "bhiwanibloodbank@haryanahealth.gov.in",
+    "address": "Bhiwani, Haryana",
+    "upcomingEvent": "Plasma Collection Drive - 2nd Dec 2025"
+  },
+  {
+    "id": 29,
+    "name": "Civil Hospital Kaithal",
+    "contact": "+91-7212345678",
+    "email": "kaithalbloodbank@haryanahealth.gov.in",
+    "address": "Kaithal, Haryana",
+    "upcomingEvent": "Awareness Camp - 5th Dec 2025"
+  },
+  {
+    "id": 30,
+    "name": "Civil Hospital Fatehabad",
+    "contact": "+91-7223456789",
+    "email": "fatehabadblood@haryanahealth.gov.in",
+    "address": "Fatehabad, Haryana",
+    "upcomingEvent": "Blood Camp - 8th Dec 2025"
+  }
+]
